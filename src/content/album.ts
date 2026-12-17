@@ -108,6 +108,4 @@ export const socials = [
 
 export const contact = {
   bookingEmail: 'immohrtal.llc@gmail.com',
-  phone: '(814) 873-5333',
-  phoneHref: 'tel:+18148735333',
 }

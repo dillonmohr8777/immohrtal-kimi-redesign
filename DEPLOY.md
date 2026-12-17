@@ -49,10 +49,10 @@ detects that form at deploy time — no config needed, but check:
    that triggered the signup in the `source` field. **Export CSV** from
    that screen any time — that's the master contact list.
 3. Forms → Form notifications → **Add notification → Email** →
-   `dillonmohr8777@gmail.com`. Every signup then lands in that inbox
-   in real time (email + which track hooked them).
+
+   Choose the private notification inbox in Netlify. Each alert includes the email and selected track.
 4. To email the list from Gmail: export the CSV, paste addresses into
-   **BCC** from dillonmohr8777@gmail.com. Fine up to a few hundred
+   **BCC** from the approved mailing account. Fine up to a few hundred
    contacts (Gmail caps ~500 recipients/day); past that, import the
    CSV into Mailchimp/ConvertKit and send from there.
 

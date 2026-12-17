@@ -106,9 +106,6 @@ export function Contact() {
         <a className="btn btn-chrome" href={`mailto:${contact.bookingEmail}`}>
           {contact.bookingEmail}
         </a>
-        <a className="btn btn-ghost" href={contact.phoneHref}>
-          {contact.phone}
-        </a>
       </div>
 
       <FanSignupForm source="site" inputId="fan-email" className="fan-form reveal reveal-later mx-auto mt-8" />
