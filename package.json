@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "prebuild": "node --loader ./scripts/strip-ts-loader.mjs scripts/gen-blog-pages.mjs",
+    "prebuild": "node scripts/check-contact.mjs && node --loader ./scripts/strip-ts-loader.mjs scripts/gen-blog-pages.mjs",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview"
   },

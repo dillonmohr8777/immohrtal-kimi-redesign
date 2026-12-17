@@ -22,7 +22,7 @@ export function ContactPage() {
         Shows, features, press, and rooms that need bars with weight.
       </p>
 
-      <div className="mt-12 grid gap-4 sm:grid-cols-2">
+      <div className="mt-12 mx-auto max-w-md">
         <a className="platform-pill reveal reveal-late no-underline" href={`mailto:${contact.bookingEmail}`}>
           <span className="platform-icon grid h-11 w-11 shrink-0 place-items-center rounded-full border" style={{ borderColor: 'var(--line-strong)' }} aria-hidden="true">
             @
@@ -30,15 +30,6 @@ export function ContactPage() {
           <span className="min-w-0 flex-1">
             <span className="mono-tag block">Email</span>
             <span className="block truncate font-body text-[16px] font-medium">{contact.bookingEmail}</span>
-          </span>
-        </a>
-        <a className="platform-pill reveal reveal-late no-underline" href={contact.phoneHref}>
-          <span className="platform-icon grid h-11 w-11 shrink-0 place-items-center rounded-full border" style={{ borderColor: 'var(--line-strong)' }} aria-hidden="true">
-            TEL
-          </span>
-          <span className="min-w-0 flex-1">
-            <span className="mono-tag block">Phone</span>
-            <span className="block font-body text-[16px] font-medium">{contact.phone}</span>
           </span>
         </a>
       </div>
